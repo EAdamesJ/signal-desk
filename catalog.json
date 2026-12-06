@@ -6,21 +6,21 @@
       "name": "Signal Desk",
       "description": "Captura, grabacion y transmision RTMP",
       "platform": "windows-x64",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "repository": "EAdamesJ/signal-desk",
-      "tag": "v0.1.1",
-      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.1/SignalDesk-win-x64-0.1.1-20261205-233849.zip",
-      "sha256": "447cf261d59a66920a47db9a14c791f0bbcfb408cc05f4f517987b275fdbef80",
-      "size_bytes": 16193621,
+      "tag": "v0.1.3",
+      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/SignalDesk-win-x64-0.1.3-20261206-082643.zip",
+      "sha256": "d35462e5d42d2ecb54dafb8d731495aaec2bb6a319d3ba8b80b1e352c41720f3",
+      "size_bytes": 16372918,
       "entrypoint": "signal-desk.exe"
     }
   ],
   "launcher": {
-    "version": "0.1.1",
+    "version": "0.1.3",
     "repository": "EAdamesJ/signal-desk",
-    "tag": "v0.1.1",
-    "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.1/CraftAnythingLauncher-win-x64.zip",
-    "sha256": "a89d9e09e4bc30afb01e15fca86e8a6d34b86581242993b74c0288356cb127f3",
-    "size_bytes": 4840903
+    "tag": "v0.1.3",
+    "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/TainouLauncher-legacy-update-win-x64.zip",
+    "sha256": "79dfa21bf27255e306551393ddcf5d05fccba88c903d38520dc172770815b4ab",
+    "size_bytes": 4968848
   }
 }
