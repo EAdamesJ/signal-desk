@@ -1,2 +1,50 @@
-# signal-desk
-Signal Desk para Windows y catálogo de Craft Anything Launcher
+<p align="center"><img src="assets/signal-desk-icon.png" width="92" alt="Icono de Signal Desk"></p>
+
+<h1 align="center">Signal Desk</h1>
+
+<p align="center">Estudio independiente de captura, grabación y transmisión para Windows x64.</p>
+
+<p align="center">
+  <a href="https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/TainouLauncher-win-x64.zip"><strong>Descargar Tainou Launcher</strong></a>
+  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.4">Novedades de Signal Desk 0.1.4</a>
+  · <a href="https://github.com/EAdamesJ/signal-desk/issues">Reportar un problema</a>
+</p>
+
+![Signal Desk 0.1.4 con sus monitores de vista previa y programa](assets/signal-desk-windows.png)
+
+## Qué puedes hacer con Signal Desk
+
+- Capturar una pantalla, una ventana o una cámara y combinar las fuentes con tarjetas de texto.
+- Preparar escenas en **Preview** y elegir lo que sale en **Program** con un corte o un fundido.
+- Mezclar micrófono y audio del sistema con medidores, controles de ganancia y silencio por separado.
+- Grabar MP4 con vídeo H.264 y audio AAC opcional, o transmitir en directo por RTMP o RTMPS.
+
+Signal Desk incluye su propio motor multimedia y funciona de forma independiente de OBS. El almacenamiento de la clave de transmisión es opcional. Si lo activas, Windows la protege mediante DPAPI para tu cuenta.
+
+## Instalar y actualizar con Tainou Launcher
+
+<img src="assets/tainou-launcher-icon.png" width="40" alt="Icono de Tainou Launcher">
+
+1. Descarga y extrae **TainouLauncher-win-x64.zip** en una carpeta de tu elección.
+2. Abre **TainouLauncher.exe**, busca **Signal Desk** y pulsa **Instalar**.
+3. Pulsa **Abrir**. Signal Desk muestra su versión en la cabecera y abre como aplicación gráfica de Windows.
+4. Para actualizar, cierra Signal Desk y pulsa **Buscar actualizaciones → Actualizar** en Tainou. Si hay una versión anterior disponible, el menú de Signal Desk permite restaurarla.
+
+![Biblioteca de Tainou Launcher con Signal Desk 0.1.4 instalado](assets/tainou-library.png)
+
+## Primera grabación
+
+Selecciona una escena y agrega una fuente. Pulsa **Start scene preview** para revisar la imagen y **CUT TO PROGRAM** para enviarla a la salida. Activa el audio que desees incluir y pulsa **Start recording**. Cuando termines, pulsa **Stop recording** y espera el estado **SAVED**. La carpeta predeterminada es **Vídeos / SignalDesk**.
+
+La guía incluida con Signal Desk explica la configuración de RTMP y RTMPS y cómo recuperarte si se pierde un dispositivo o una conexión.
+
+## Versiones y archivos
+
+| Producto | Versión de prueba | Descarga |
+| --- | --- | --- |
+| Signal Desk | 0.1.4 | Desde Tainou Launcher |
+| Tainou Launcher | 0.1.3 | [ZIP para Windows x64](https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/TainouLauncher-win-x64.zip) |
+
+Este repositorio aloja los paquetes de [GitHub Releases](https://github.com/EAdamesJ/signal-desk/releases), el catálogo firmado y la clave pública que usa Tainou para verificarlo. Los avisos y las fuentes del runtime están enlazados en la [publicación 0.1.3](https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.3).
+
+Si algo falla, abre un [issue](https://github.com/EAdamesJ/signal-desk/issues/new) e indica la versión de Windows, la versión de la aplicación, los pasos para reproducirlo y el mensaje de error. Omite las claves de transmisión y las URL privadas.
