@@ -6,16 +6,16 @@
 
 <p align="center">
   <a href="https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/TainouLauncher-win-x64.zip"><strong>Descargar Tainou Launcher</strong></a>
-  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.4">Novedades de Signal Desk 0.1.4</a>
+  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.5">Novedades de Signal Desk 0.1.5</a>
   · <a href="https://github.com/EAdamesJ/signal-desk/issues">Reportar un problema</a>
 </p>
 
-![Signal Desk 0.1.4 con sus monitores de vista previa y programa](assets/signal-desk-windows.png)
+![Signal Desk 0.1.5 con sus monitores de Edición y Salida](assets/signal-desk-windows.png)
 
 ## Qué puedes hacer con Signal Desk
 
 - Capturar una pantalla, una ventana o una cámara y combinar las fuentes con tarjetas de texto.
-- Preparar escenas en **Preview** y elegir lo que sale en **Program** con un corte o un fundido.
+- Preparar escenas en **Edición** y elegir lo que sale en **Salida** con un corte o un fundido.
 - Mezclar micrófono y audio del sistema con medidores, controles de ganancia y silencio por separado.
 - Grabar MP4 con vídeo H.264 y audio AAC opcional, o transmitir en directo por RTMP o RTMPS.
 
@@ -34,15 +34,20 @@ Signal Desk incluye su propio motor multimedia y funciona de forma independiente
 
 ## Primera grabación
 
-Selecciona una escena y agrega una fuente. Pulsa **Start scene preview** para revisar la imagen y **CUT TO PROGRAM** para enviarla a la salida. Activa el audio que desees incluir y pulsa **Start recording**. Cuando termines, pulsa **Stop recording** y espera el estado **SAVED**. La carpeta predeterminada es **Vídeos / SignalDesk**.
+Selecciona una escena y agrega una fuente. Pulsa **Iniciar vista previa** para revisar la imagen y **Transición a salida** para enviarla a la salida. Activa el audio que desees incluir y pulsa **Iniciar grabación**. Cuando termines, pulsa **Detener grabación** y espera a que se guarde el archivo. La carpeta predeterminada es **Vídeos / SignalDesk**.
 
 La guía incluida con Signal Desk explica la configuración de RTMP y RTMPS y cómo recuperarte si se pierde un dispositivo o una conexión.
+
+## Tainou Clips
+
+Tainou Clips sugiere fragmentos de grabaciones en español y exporta los elegidos a MP4. Instálalo desde la biblioteca de Tainou Launcher. Puedes importar un SRT o configurar Whisper y un modelo multilingüe para transcribir localmente. FFmpeg se usa para exportar. Consulta los requisitos y las limitaciones de la [primera versión de prueba](https://github.com/EAdamesJ/signal-desk/releases/tag/tainou-clips-v0.1.0).
 
 ## Versiones y archivos
 
 | Producto | Versión de prueba | Descarga |
 | --- | --- | --- |
-| Signal Desk | 0.1.4 | Desde Tainou Launcher |
+| Signal Desk | 0.1.5 | Desde Tainou Launcher |
+| Tainou Clips | 0.1.0 | Desde Tainou Launcher |
 | Tainou Launcher | 0.1.3 | [ZIP para Windows x64](https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/TainouLauncher-win-x64.zip) |
 
 Este repositorio aloja los paquetes de [GitHub Releases](https://github.com/EAdamesJ/signal-desk/releases), el catálogo firmado y la clave pública que usa Tainou para verificarlo. Los avisos y las fuentes del runtime están enlazados en la [publicación 0.1.3](https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.3).

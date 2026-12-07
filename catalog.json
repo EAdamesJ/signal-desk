@@ -6,12 +6,12 @@
       "name": "Signal Desk",
       "description": "Captura, grabacion y transmision RTMP",
       "platform": "windows-x64",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "repository": "EAdamesJ/signal-desk",
-      "tag": "v0.1.4",
-      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.4/SignalDesk-win-x64-0.1.4-20261206-090451.zip",
-      "sha256": "662a3cab6664805ee2e308d5a124cc794001ceed0568b1a54ff24c877c350719",
-      "size_bytes": 16384333,
+      "tag": "v0.1.5",
+      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.5/SignalDesk-win-x64-0.1.5-20261206-223415.zip",
+      "sha256": "6ecfde5b0ec434612b00c127c0813f1a59adc9ae927eca9fabacd4dfdfe640de",
+      "size_bytes": 16392616,
       "entrypoint": "signal-desk.exe"
     },
     {
