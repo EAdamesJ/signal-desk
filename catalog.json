@@ -13,6 +13,19 @@
       "sha256": "662a3cab6664805ee2e308d5a124cc794001ceed0568b1a54ff24c877c350719",
       "size_bytes": 16384333,
       "entrypoint": "signal-desk.exe"
+    },
+    {
+      "id": "tainou-clips",
+      "name": "Tainou Clips",
+      "description": "Sugiere momentos de grabaciones en español y exporta clips MP4",
+      "platform": "windows-x64",
+      "version": "0.1.0",
+      "repository": "EAdamesJ/signal-desk",
+      "tag": "tainou-clips-v0.1.0",
+      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-clips-v0.1.0/TainouClips-win-x64-0.1.0.zip",
+      "sha256": "54bc75524f944153fa389821179a5d4c487ebfda30c67de67c10355cab058bda",
+      "size_bytes": 12882,
+      "entrypoint": "TainouClips.exe"
     }
   ],
   "launcher": {
