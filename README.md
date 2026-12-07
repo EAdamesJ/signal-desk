@@ -41,14 +41,14 @@ La guía incluida con Signal Desk explica la configuración de RTMP y RTMPS y c�
 ## Tainou Clips
 
 <img src="assets/tainou-clips.png" width="40" alt="Icono de Tainou Clips">
-Tainou Clips sugiere fragmentos de grabaciones en español y exporta los elegidos a MP4. Instálalo desde la biblioteca de Tainou Launcher. Puedes importar un SRT o configurar Whisper y un modelo multilingüe para transcribir localmente. FFmpeg se usa para exportar. Consulta los requisitos y las limitaciones de la [versión de prueba](https://github.com/EAdamesJ/signal-desk/releases/tag/tainou-clips-v0.1.1).
+Tainou Clips sugiere fragmentos de grabaciones en español y exporta los elegidos a MP4. Instálalo desde la biblioteca de Tainou Launcher. Abre el vídeo y pulsa **Generar clips con IA**. Whisper transcribe el audio localmente. Puedes ajustar los cortes, revisar los fragmentos y exportar en formato vertical con subtítulos visibles. El SRT se puede guardar o importar de forma opcional. Consulta los requisitos y las limitaciones de la [versión de prueba](https://github.com/EAdamesJ/signal-desk/releases/tag/tainou-clips-v0.2.0).
 
 ## Versiones y archivos
 
 | Producto | Versión de prueba | Descarga |
 | --- | --- | --- |
 | Signal Desk | 0.1.5 | Desde Tainou Launcher |
-| Tainou Clips | 0.1.1 | Desde Tainou Launcher |
+| Tainou Clips | 0.2.0 | Desde Tainou Launcher |
 | Tainou Launcher | 0.1.4 | [ZIP para Windows x64](https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.4/TainouLauncher-win-x64.zip) |
 
 Este repositorio aloja los paquetes de [GitHub Releases](https://github.com/EAdamesJ/signal-desk/releases), el catálogo firmado y la clave pública que usa Tainou para verificarlo. Los avisos y las fuentes del runtime están enlazados en la [publicación 0.1.3](https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.3).
