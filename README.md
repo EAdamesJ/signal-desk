@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.5/TainouLauncher-win-x64.zip"><strong>Descargar Tainou Launcher</strong></a>
-  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.6">Novedades de Signal Desk 0.1.6</a>
+  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.7">Novedades de Signal Desk 0.1.7</a>
   · <a href="https://github.com/EAdamesJ/signal-desk/issues">Reportar un problema</a>
 </p>
 
@@ -19,7 +19,7 @@
 - Mezclar micrófono y audio del sistema con medidores, controles de ganancia y silencio por separado.
 - Grabar MP4 con vídeo H.264 y audio AAC opcional, o transmitir en directo por RTMP o RTMPS.
 
-Signal Desk incluye su propio motor multimedia y funciona de forma independiente de OBS. El almacenamiento de la clave de transmisión es opcional. Si lo activas, Windows la protege mediante DPAPI para tu cuenta.
+El paquete de Signal Desk incluye GStreamer y los complementos necesarios para Windows x64. Puedes usarlo sin instalar GStreamer u OBS por separado. El almacenamiento de la clave de transmisión es opcional. Si lo activas, Windows la protege mediante DPAPI para tu cuenta.
 
 ## Instalar y actualizar con Tainou Launcher
 
@@ -31,6 +31,8 @@ Signal Desk incluye su propio motor multimedia y funciona de forma independiente
 4. Para actualizar, cierra Signal Desk y pulsa **Buscar actualizaciones → Actualizar** en Tainou. Si hay una versión anterior disponible, el menú de Signal Desk permite restaurarla.
 
 ![Biblioteca de Tainou Launcher con Signal Desk 0.1.4 instalado](assets/tainou-library.png)
+
+Las aplicaciones nuevas aparecen con **Instalar** cuando Tainou descarga el catálogo firmado. Las aplicaciones instaladas muestran **Actualizar** cuando se publica una versión superior. El propio launcher tiene su entrada de versión y se actualiza por separado.
 
 ## Primera grabación
 
@@ -47,10 +49,12 @@ Tainou Clips sugiere fragmentos de grabaciones en español y exporta los elegido
 
 | Producto | Versión de prueba | Descarga |
 | --- | --- | --- |
-| Signal Desk | 0.1.6 | Desde Tainou Launcher |
+| Signal Desk | 0.1.7 | Desde Tainou Launcher |
 | Tainou Clips | 0.3.0 | Desde Tainou Launcher |
 | Tainou Launcher | 0.1.5 | [ZIP para Windows x64](https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.5/TainouLauncher-win-x64.zip) |
 
 Este repositorio aloja los paquetes de [GitHub Releases](https://github.com/EAdamesJ/signal-desk/releases), el catálogo firmado y la clave pública que usa Tainou para verificarlo. Los avisos y las fuentes del runtime están enlazados en la [publicación 0.1.3](https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.3).
+
+Cada paquete incluye los avisos y las licencias de sus componentes de terceros. La licencia del código propio queda pendiente de elección.
 
 Si algo falla, abre un [issue](https://github.com/EAdamesJ/signal-desk/issues/new) e indica la versión de Windows, la versión de la aplicación, los pasos para reproducirlo y el mensaje de error. Omite las claves de transmisión y las URL privadas.
