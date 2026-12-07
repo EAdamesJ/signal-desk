@@ -19,21 +19,21 @@
       "name": "Tainou Clips",
       "description": "Sugiere momentos de grabaciones en español y exporta clips MP4",
       "platform": "windows-x64",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "repository": "EAdamesJ/signal-desk",
-      "tag": "tainou-clips-v0.1.0",
-      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-clips-v0.1.0/TainouClips-win-x64-0.1.0.zip",
-      "sha256": "54bc75524f944153fa389821179a5d4c487ebfda30c67de67c10355cab058bda",
-      "size_bytes": 12882,
+      "tag": "tainou-clips-v0.1.1",
+      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-clips-v0.1.1/TainouClips-win-x64-0.1.1.zip",
+      "sha256": "00df0adc1bc68da78f90e87695fc401c266f5cb8df366a81c111e21891dcd5cf",
+      "size_bytes": 38976,
       "entrypoint": "TainouClips.exe"
     }
   ],
   "launcher": {
-    "version": "0.1.3",
+    "version": "0.1.4",
     "repository": "EAdamesJ/signal-desk",
-    "tag": "v0.1.3",
-    "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.3/TainouLauncher-legacy-update-win-x64.zip",
-    "sha256": "79dfa21bf27255e306551393ddcf5d05fccba88c903d38520dc172770815b4ab",
-    "size_bytes": 4968848
+    "tag": "tainou-launcher-v0.1.4",
+    "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.4/TainouLauncher-legacy-update-win-x64.zip",
+    "sha256": "05b4e18868e8377e64ee241d2702e8e34a6d729a35cac061ac0d6dfea7088f08",
+    "size_bytes": 4978812
   }
 }
