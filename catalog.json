@@ -6,11 +6,11 @@
       "name": "Signal Desk",
       "description": "Captura, grabacion y transmision RTMP",
       "platform": "windows-x64",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "repository": "EAdamesJ/signal-desk",
-      "tag": "v0.1.5",
-      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.5/SignalDesk-win-x64-0.1.5-20261206-223415.zip",
-      "sha256": "6ecfde5b0ec434612b00c127c0813f1a59adc9ae927eca9fabacd4dfdfe640de",
+      "tag": "v0.1.6",
+      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/v0.1.6/SignalDesk-win-x64-0.1.6-20261206-233249.zip",
+      "sha256": "de6438972698482c242afa9719baa134da5be56c8e21e435844f1e250855ad55",
       "size_bytes": 16392616,
       "entrypoint": "signal-desk.exe"
     },
@@ -29,11 +29,11 @@
     }
   ],
   "launcher": {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "repository": "EAdamesJ/signal-desk",
-    "tag": "tainou-launcher-v0.1.4",
-    "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.4/TainouLauncher-legacy-update-win-x64.zip",
-    "sha256": "05b4e18868e8377e64ee241d2702e8e34a6d729a35cac061ac0d6dfea7088f08",
-    "size_bytes": 4978812
+    "tag": "tainou-launcher-v0.1.5",
+    "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.5/TainouLauncher-legacy-update-win-x64.zip",
+    "sha256": "797d73e74ca768fb3a36270a12aae7256cd69093e8b846e66098ab238fdbf547",
+    "size_bytes": 4987100
   }
 }

@@ -5,8 +5,8 @@
 <p align="center">Estudio independiente de captura, grabación y transmisión para Windows x64.</p>
 
 <p align="center">
-  <a href="https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.4/TainouLauncher-win-x64.zip"><strong>Descargar Tainou Launcher</strong></a>
-  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.5">Novedades de Signal Desk 0.1.5</a>
+  <a href="https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.5/TainouLauncher-win-x64.zip"><strong>Descargar Tainou Launcher</strong></a>
+  · <a href="https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.6">Novedades de Signal Desk 0.1.6</a>
   · <a href="https://github.com/EAdamesJ/signal-desk/issues">Reportar un problema</a>
 </p>
 
@@ -47,9 +47,9 @@ Tainou Clips sugiere fragmentos de grabaciones en español y exporta los elegido
 
 | Producto | Versión de prueba | Descarga |
 | --- | --- | --- |
-| Signal Desk | 0.1.5 | Desde Tainou Launcher |
+| Signal Desk | 0.1.6 | Desde Tainou Launcher |
 | Tainou Clips | 0.2.0 | Desde Tainou Launcher |
-| Tainou Launcher | 0.1.4 | [ZIP para Windows x64](https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.4/TainouLauncher-win-x64.zip) |
+| Tainou Launcher | 0.1.5 | [ZIP para Windows x64](https://github.com/EAdamesJ/signal-desk/releases/download/tainou-launcher-v0.1.5/TainouLauncher-win-x64.zip) |
 
 Este repositorio aloja los paquetes de [GitHub Releases](https://github.com/EAdamesJ/signal-desk/releases), el catálogo firmado y la clave pública que usa Tainou para verificarlo. Los avisos y las fuentes del runtime están enlazados en la [publicación 0.1.3](https://github.com/EAdamesJ/signal-desk/releases/tag/v0.1.3).
 
