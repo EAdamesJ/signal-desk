@@ -19,12 +19,12 @@
       "name": "Tainou Clips",
       "description": "Sugiere momentos de grabaciones en español y exporta clips MP4",
       "platform": "windows-x64",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "repository": "EAdamesJ/signal-desk",
-      "tag": "tainou-clips-v0.2.0",
-      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-clips-v0.2.0/TainouClips-win-x64-0.2.0.zip",
-      "sha256": "397708b17747aac306cd2720df35b2ed6c9210016e273a6150965ff11f47b065",
-      "size_bytes": 47273,
+      "tag": "tainou-clips-v0.3.0",
+      "asset_url": "https://github.com/EAdamesJ/signal-desk/releases/download/tainou-clips-v0.3.0/TainouClips-win-x64-0.3.0.zip",
+      "sha256": "e6299e2dc0aaf593511cc510efcfaeec03efc401d6679002e2c941ba5491d104",
+      "size_bytes": 53345167,
       "entrypoint": "TainouClips.exe"
     }
   ],
